@@ -4,6 +4,7 @@
 !.vscode/launch.json
 !.vscode/extensions.json
 *.code-workspace
+text_ignore.txt
 
 # Local History for Visual Studio Code
 .history/
